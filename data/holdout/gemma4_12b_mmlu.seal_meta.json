@@ -1,0 +1,11 @@
+{
+  "name": "gemma4_12b_mmlu",
+  "source_traj": "data/stage2_gemma4_12b_mmlu.jsonl",
+  "seed": 2026,
+  "n_total": 200,
+  "n_dev": 100,
+  "n_holdout": 100,
+  "sealed_at": "2026-07-19T18:01:18Z",
+  "retrospective": false,
+  "retrospective_note": null
+}

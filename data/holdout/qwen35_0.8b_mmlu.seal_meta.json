@@ -1,0 +1,11 @@
+{
+  "name": "qwen35_0.8b_mmlu",
+  "source_traj": "data/stage2_qwen35_0.8b_mmlu.jsonl",
+  "seed": 2026,
+  "n_total": 300,
+  "n_dev": 150,
+  "n_holdout": 150,
+  "sealed_at": "2026-07-18T17:21:33Z",
+  "retrospective": false,
+  "retrospective_note": null
+}

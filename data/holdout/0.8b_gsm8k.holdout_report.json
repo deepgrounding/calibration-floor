@@ -1,0 +1,29 @@
+{
+  "name": "0.8b_gsm8k",
+  "retrospective": true,
+  "n_holdout": 150,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.7877974356706939,
+  "delta_dev": 0.013333333333333334,
+  "acc_never_holdout": 0.35333333333333333,
+  "acc_always_holdout": 0.2733333333333333,
+  "acc_select_holdout": 0.36,
+  "gain_holdout": 0.006666666666666654,
+  "Delta_holdout": 0.006666666666666667,
+  "lambda_holdout": 4.644329896907216,
+  "identity_err": 8.673617379884035e-19,
+  "oracle_regret": {
+    "acc_oracle": 0.38,
+    "acc_select": 0.36,
+    "regret": 0.020000000000000018,
+    "regret_frac": 0.7500000000000006,
+    "pass_h2_target": false
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.12,
+    "mean_acc": 0.34360466666666667,
+    "std_acc": 0.009526439255508265,
+    "p95_acc": 0.36
+  },
+  "decrypted_at": "2026-07-13T16:19:36Z"
+}

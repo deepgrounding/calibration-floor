@@ -1,0 +1,15 @@
+{
+  "name": "4b_gsm8k",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 200,
+  "tau_star": 0.8687514689317122,
+  "delta_dev": 0.015,
+  "acc_never_dev": 0.855,
+  "acc_always_dev": 0.755,
+  "acc_select_dev": 0.87,
+  "cv_r": 0.2268119520340368,
+  "cv_d": 0.3586832325824373,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-13T16:19:38Z"
+}

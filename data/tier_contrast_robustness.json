@@ -1,0 +1,82 @@
+{
+  "task_paired": {
+    "per_task": {
+      "gsm8k": {
+        "delta_changed": 0.09503711859844902,
+        "delta_harmful": 0.023446322538341044
+      },
+      "mmlu": {
+        "delta_changed": 0.1209895727515915,
+        "delta_harmful": 0.05963949063727482
+      },
+      "arc": {
+        "delta_changed": 0.1182463263226965,
+        "delta_harmful": 0.07206492794486216
+      }
+    },
+    "changed": {
+      "diffs": [
+        0.09503711859844902,
+        0.1209895727515915,
+        0.1182463263226965
+      ],
+      "n_tasks": 3,
+      "n_positive": 3,
+      "sign_test_p": 0.25
+    },
+    "harmful": {
+      "diffs": [
+        0.023446322538341044,
+        0.05963949063727482,
+        0.07206492794486216
+      ],
+      "n_tasks": 3,
+      "n_positive": 3,
+      "sign_test_p": 0.25
+    }
+  },
+  "checkpoint_permutation": {
+    "changed": {
+      "checkpoint_rates": {
+        "0.8b": 0.13598074608904934,
+        "2b": 0.1034047919293821,
+        "4b": 0.0018281535648994515,
+        "9b": 0.014585232452142206
+      },
+      "observed_floor_vs_capable_diff": 0.11148607600069489,
+      "n_distinct_partitions": 3,
+      "p_exact_two_sided": 0.3333333333333333,
+      "p_floor_given_4_checkpoints": 0.3333333333333333
+    },
+    "harmful": {
+      "checkpoint_rates": {
+        "0.8b": 0.056558363417569195,
+        "2b": 0.05170239596469105,
+        "4b": 0.0009140767824497258,
+        "9b": 0.004557885141294439
+      },
+      "observed_floor_vs_capable_diff": 0.05139439872925804,
+      "n_distinct_partitions": 3,
+      "p_exact_two_sided": 0.3333333333333333,
+      "p_floor_given_4_checkpoints": 0.3333333333333333
+    }
+  },
+  "checkpoint_bootstrap": {
+    "changed": {
+      "median_or": 16.067581747539776,
+      "ci95": [
+        7.694605921319453,
+        76.54240631163708
+      ],
+      "note": "resamples only 2 checkpoints per tier with replacement -- the resampling distribution has few distinct support points (at most 3 combos per tier), disclosed rather than smoothed over"
+    },
+    "harmful": {
+      "median_or": 19.36636711807555,
+      "ci95": [
+        11.408393866020983,
+        52.6934650940389
+      ],
+      "note": "resamples only 2 checkpoints per tier with replacement -- the resampling distribution has few distinct support points (at most 3 combos per tier), disclosed rather than smoothed over"
+    }
+  }
+}

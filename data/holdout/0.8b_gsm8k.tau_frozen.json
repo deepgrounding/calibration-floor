@@ -1,0 +1,15 @@
+{
+  "name": "0.8b_gsm8k",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 150,
+  "tau_star": 0.7877974356706939,
+  "delta_dev": 0.013333333333333334,
+  "acc_never_dev": 0.44,
+  "acc_always_dev": 0.34,
+  "acc_select_dev": 0.4533333333333333,
+  "cv_r": 0.40543627692585,
+  "cv_d": 0.2187144179587909,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-13T16:19:35Z"
+}

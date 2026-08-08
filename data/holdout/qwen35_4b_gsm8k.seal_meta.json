@@ -1,0 +1,11 @@
+{
+  "name": "qwen35_4b_gsm8k",
+  "source_traj": "data/stage2_qwen35_4b_gsm8k.jsonl",
+  "seed": 2026,
+  "n_total": 400,
+  "n_dev": 200,
+  "n_holdout": 200,
+  "sealed_at": "2026-07-18T11:12:27Z",
+  "retrospective": false,
+  "retrospective_note": null
+}

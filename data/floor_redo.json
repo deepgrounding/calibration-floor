@@ -1,0 +1,86 @@
+{
+  "qwen35_0.8b_arc": {
+    "signal": "p_norm",
+    "auroc": 0.6459948320413437,
+    "auroc_star": NaN,
+    "binormal_pass": false,
+    "empirical_max_delta": 0.0,
+    "bootstrap_ci": [
+      0.0,
+      0.035211267605633804
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.9597593592570124,
+    "binormal_max_dev": 0.14430528241793544
+  },
+  "qwen35_0.8b_gsm8k": {
+    "signal": "p_norm",
+    "auroc": 0.676056338028169,
+    "auroc_star": 0.002338867490523633,
+    "binormal_pass": true,
+    "empirical_max_delta": 0.006802721088435374,
+    "bootstrap_ci": [
+      0.0,
+      0.02040816326530612
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.8979769229760994,
+    "binormal_max_dev": 0.2145231047111844
+  },
+  "qwen35_0.8b_mmlu": {
+    "signal": "p_norm",
+    "auroc": 0.5173555908850026,
+    "auroc_star": 0.5715815073015034,
+    "binormal_pass": false,
+    "empirical_max_delta": 0.008,
+    "bootstrap_ci": [
+      0.0,
+      0.048
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.9725749660307562,
+    "binormal_max_dev": 0.12540669965274864
+  },
+  "qwen35_2b_arc": {
+    "signal": "p_true",
+    "auroc": 0.7881944444444444,
+    "auroc_star": NaN,
+    "binormal_pass": false,
+    "empirical_max_delta": 0.0,
+    "bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.9854309017252921,
+    "binormal_max_dev": 0.09287470415721344
+  },
+  "qwen35_2b_gsm8k": {
+    "signal": "p_true",
+    "auroc": 0.7391666666666666,
+    "auroc_star": NaN,
+    "binormal_pass": false,
+    "empirical_max_delta": 0.0,
+    "bootstrap_ci": [
+      0.0,
+      0.034482758620689655
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.9714640243905366,
+    "binormal_max_dev": 0.17254453555188
+  },
+  "qwen35_2b_mmlu": {
+    "signal": "p_true",
+    "auroc": 0.6345274390243902,
+    "auroc_star": 0.002338867490523633,
+    "binormal_pass": true,
+    "empirical_max_delta": 0.008771929824561403,
+    "bootstrap_ci": [
+      0.0,
+      0.02631578947368421
+    ],
+    "nonparametric_pass": false,
+    "binormal_r2": 0.8977807481199755,
+    "binormal_max_dev": 0.19925313003802836
+  }
+}

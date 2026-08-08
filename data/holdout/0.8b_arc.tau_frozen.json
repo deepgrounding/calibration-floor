@@ -1,0 +1,15 @@
+{
+  "name": "0.8b_arc",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 150,
+  "tau_star": 0.6694305336577119,
+  "delta_dev": 0.06,
+  "acc_never_dev": 0.35333333333333333,
+  "acc_always_dev": 0.4,
+  "acc_select_dev": 0.41333333333333333,
+  "cv_r": 0.11273238538087721,
+  "cv_d": 0.11416813237297072,
+  "use_constant_rd_floor": true,
+  "frozen_at": "2026-07-13T16:19:37Z"
+}

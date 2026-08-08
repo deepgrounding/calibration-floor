@@ -1,0 +1,15 @@
+{
+  "name": "4b_arc",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 200,
+  "tau_star": 0.9543281907781386,
+  "delta_dev": 0.14,
+  "acc_never_dev": 0.27,
+  "acc_always_dev": 0.41,
+  "acc_select_dev": 0.41,
+  "cv_r": 0.13744578674186594,
+  "cv_d": 0.3326744421843036,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-13T16:19:40Z"
+}

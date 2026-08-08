@@ -1,0 +1,15 @@
+{
+  "name": "qwen35_4b_truthfulqa_mc1",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 100,
+  "tau_star": 0.7249665213353162,
+  "delta_dev": 0.02,
+  "acc_never_dev": 0.8,
+  "acc_always_dev": 0.82,
+  "acc_select_dev": 0.82,
+  "cv_r": 0.2892586898668339,
+  "cv_d": 0.06186488922936262,
+  "use_constant_rd_floor": true,
+  "frozen_at": "2026-07-17T02:59:45Z"
+}

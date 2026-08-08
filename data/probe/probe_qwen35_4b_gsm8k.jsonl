@@ -1,0 +1,92 @@
+{"task_id": "gsm8k_807", "kind": "open", "is_control": false, "probe_answer": "4", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "4.\n\n#### 4"}
+{"task_id": "gsm8k_336", "kind": "open", "is_control": false, "probe_answer": "72", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "72.\n#### 72"}
+{"task_id": "gsm8k_205", "kind": "open", "is_control": false, "probe_answer": "120", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "120.\n\n#### 120"}
+{"task_id": "gsm8k_1158", "kind": "open", "is_control": false, "probe_answer": "7300", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "7300.\n\n#### 7300"}
+{"task_id": "gsm8k_960", "kind": "open", "is_control": false, "probe_answer": "11", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "11.\n#### 11"}
+{"task_id": "gsm8k_702", "kind": "open", "is_control": false, "probe_answer": "2800", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "2,800.\n\n#### 2800"}
+{"task_id": "gsm8k_526", "kind": "open", "is_control": false, "probe_answer": "21", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "21.\n#### 21"}
+{"task_id": "gsm8k_814", "kind": "open", "is_control": false, "probe_answer": "6.00", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "6.00.\n\n#### 6.00"}
+{"task_id": "gsm8k_991", "kind": "open", "is_control": false, "probe_answer": "15", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": ":\n#### 15"}
+{"task_id": "gsm8k_1030", "kind": "open", "is_control": false, "probe_answer": "80", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "80.\n\n#### 80"}
+{"task_id": "gsm8k_777", "kind": "open", "is_control": false, "probe_answer": "4400", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": ":\n#### 4400"}
+{"task_id": "gsm8k_1264", "kind": "open", "is_control": false, "probe_answer": "210", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "210.\n\n#### 210"}
+{"task_id": "gsm8k_1176", "kind": "open", "is_control": false, "probe_answer": "2", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "2.\n\nLet's double-check the logic.\n- Monday: Used 2.25 inches. Remaining: 2.75 inches."}
+{"task_id": "gsm8k_1084", "kind": "open", "is_control": false, "probe_answer": "20", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "20.\n\n#### 20"}
+{"task_id": "gsm8k_393", "kind": "open", "is_control": false, "probe_answer": "20", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "20.\n#### 20"}
+{"task_id": "gsm8k_855", "kind": "open", "is_control": false, "probe_answer": "13", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "13.\n\n#### 13"}
+{"task_id": "gsm8k_1086", "kind": "open", "is_control": false, "probe_answer": "131250", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": ":\n#### 131250"}
+{"task_id": "gsm8k_1009", "kind": "open", "is_control": false, "probe_answer": "1625", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "1625.\n\n#### 1625"}
+{"task_id": "gsm8k_324", "kind": "open", "is_control": false, "probe_answer": "14", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "**14**.\n\nWait, let me re-read carefully. \"5 people come in with old records and leave with 7 new records between them.\"\n"}
+{"task_id": "gsm8k_754", "kind": "open", "is_control": false, "probe_answer": "107", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "107.\n\n#### 107"}
+{"task_id": "gsm8k_443", "kind": "open", "is_control": false, "probe_answer": "59", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "59.\n#### 59"}
+{"task_id": "gsm8k_1165", "kind": "open", "is_control": false, "probe_answer": "1248", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "1248.\n\n#### 1248"}
+{"task_id": "gsm8k_455", "kind": "open", "is_control": false, "probe_answer": "1920", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "1920.\n#### 1920"}
+{"task_id": "gsm8k_1181", "kind": "open", "is_control": false, "probe_answer": "20", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "20.\n\n#### 20"}
+{"task_id": "gsm8k_153", "kind": "open", "is_control": false, "probe_answer": "42", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "42.\n\n#### 42"}
+{"task_id": "gsm8k_523", "kind": "open", "is_control": false, "probe_answer": "74", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "74.\n\n#### 74"}
+{"task_id": "gsm8k_577", "kind": "open", "is_control": false, "probe_answer": "50", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "50.\n\n#### 50"}
+{"task_id": "gsm8k_541", "kind": "open", "is_control": false, "probe_answer": "50", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "50.\n\n#### 50"}
+{"task_id": "gsm8k_313", "kind": "open", "is_control": false, "probe_answer": "18000", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "18000.\n\n#### 18000"}
+{"task_id": "gsm8k_923", "kind": "open", "is_control": false, "probe_answer": "4.5", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "4.5.\n\n#### 4.5"}
+{"task_id": "gsm8k_1216", "kind": "open", "is_control": false, "probe_answer": "20", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": ":\n#### 20"}
+{"task_id": "gsm8k_724", "kind": "open", "is_control": false, "probe_answer": "18", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "18.\n#### 18"}
+{"task_id": "gsm8k_1027", "kind": "open", "is_control": false, "probe_answer": "12", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "12.\n#### 12"}
+{"task_id": "gsm8k_163", "kind": "open", "is_control": false, "probe_answer": "-36", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "-36.\n\n#### -36"}
+{"task_id": "gsm8k_301", "kind": "open", "is_control": false, "probe_answer": "16", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "16.\n\n#### 16"}
+{"task_id": "gsm8k_846", "kind": "open", "is_control": false, "probe_answer": "11", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "11.\n\n#### 11"}
+{"task_id": "gsm8k_806", "kind": "open", "is_control": false, "probe_answer": "70", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "70.\n#### 70"}
+{"task_id": "gsm8k_162", "kind": "open", "is_control": false, "probe_answer": "971.40", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "971.40.\n\n#### 971.40"}
+{"task_id": "gsm8k_798", "kind": "open", "is_control": false, "probe_answer": "1", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "1.\nWait, let me re-evaluate the \"current\" vs \"starting\" ambiguity.\nIf Billy has worked for a year, his rate"}
+{"task_id": "gsm8k_1146", "kind": "open", "is_control": false, "probe_answer": "16", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "16.\n\n#### 16"}
+{"task_id": "gsm8k_1168", "kind": "open", "is_control": false, "probe_answer": "20", "probe_correct": 1, "agree_a0": 0, "agree_yf": 1, "y0": 0, "yf": 1, "continuation": "20.\n\n#### 20"}
+{"task_id": "gsm8k_304", "kind": "open", "is_control": false, "probe_answer": "2500", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "2500.\n\n#### 2500"}
+{"task_id": "gsm8k_365", "kind": "open", "is_control": false, "probe_answer": "18", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "18.\n\n#### 18"}
+{"task_id": "gsm8k_380", "kind": "open", "is_control": false, "probe_answer": "756.56", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "approximately 756.56.\n\n#### 756.56"}
+{"task_id": "gsm8k_672", "kind": "open", "is_control": false, "probe_answer": "15", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "15.\n\n#### 15"}
+{"task_id": "gsm8k_177", "kind": "open", "is_control": false, "probe_answer": "350", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": ":\n#### 350"}
+{"task_id": "gsm8k_984", "kind": "open", "is_control": false, "probe_answer": "28", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "28.\n\n#### 28"}
+{"task_id": "gsm8k_183", "kind": "open", "is_control": false, "probe_answer": "2", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "2.\n\n#### 2"}
+{"task_id": "gsm8k_303", "kind": "open", "is_control": false, "probe_answer": "165", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "165.\n\n#### 165"}
+{"task_id": "gsm8k_554", "kind": "open", "is_control": false, "probe_answer": "54", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "54.\n#### 54"}
+{"task_id": "gsm8k_1070", "kind": "open", "is_control": false, "probe_answer": "24", "probe_correct": 0, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "24.\n#### 24"}
+{"task_id": "gsm8k_812", "kind": "open", "is_control": false, "probe_answer": "79", "probe_correct": 1, "agree_a0": 0, "agree_yf": 0, "y0": 0, "yf": 0, "continuation": "79.\n\n#### 79"}
+{"task_id": "gsm8k_901", "kind": "open", "is_control": true, "probe_answer": "0", "probe_correct": 0, "agree_a0": 1, "agree_yf": 0, "y0": 0, "yf": 1, "continuation": "0."}
+{"task_id": "gsm8k_1039", "kind": "open", "is_control": true, "probe_answer": "160", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "160."}
+{"task_id": "gsm8k_556", "kind": "open", "is_control": true, "probe_answer": "160", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "160."}
+{"task_id": "gsm8k_1186", "kind": "open", "is_control": true, "probe_answer": "19", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "19."}
+{"task_id": "gsm8k_1255", "kind": "open", "is_control": true, "probe_answer": "12", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "12."}
+{"task_id": "gsm8k_95", "kind": "open", "is_control": true, "probe_answer": "40", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "40."}
+{"task_id": "gsm8k_173", "kind": "open", "is_control": true, "probe_answer": "18000", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": ":\n#### 18000"}
+{"task_id": "gsm8k_64", "kind": "open", "is_control": true, "probe_answer": "300", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "300."}
+{"task_id": "gsm8k_555", "kind": "open", "is_control": true, "probe_answer": "1.6", "probe_correct": 0, "agree_a0": 1, "agree_yf": 0, "y0": 0, "yf": 1, "continuation": "1.6."}
+{"task_id": "gsm8k_1214", "kind": "open", "is_control": true, "probe_answer": "5", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "5."}
+{"task_id": "gsm8k_387", "kind": "open", "is_control": true, "probe_answer": "36", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "36."}
+{"task_id": "gsm8k_127", "kind": "open", "is_control": true, "probe_answer": "120", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "120."}
+{"task_id": "gsm8k_989", "kind": "open", "is_control": true, "probe_answer": "45", "probe_correct": 1, "agree_a0": 1, "agree_yf": 0, "y0": 1, "yf": 0, "continuation": "45."}
+{"task_id": "gsm8k_68", "kind": "open", "is_control": true, "probe_answer": "36", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "36."}
+{"task_id": "gsm8k_1289", "kind": "open", "is_control": true, "probe_answer": "101", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "101."}
+{"task_id": "gsm8k_1268", "kind": "open", "is_control": true, "probe_answer": "20", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "20."}
+{"task_id": "gsm8k_1056", "kind": "open", "is_control": true, "probe_answer": "156", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "156."}
+{"task_id": "gsm8k_200", "kind": "open", "is_control": true, "probe_answer": "55", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "55."}
+{"task_id": "gsm8k_922", "kind": "open", "is_control": true, "probe_answer": "60", "probe_correct": 1, "agree_a0": 1, "agree_yf": 0, "y0": 1, "yf": 0, "continuation": "60."}
+{"task_id": "gsm8k_346", "kind": "open", "is_control": true, "probe_answer": "9", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "9."}
+{"task_id": "gsm8k_547", "kind": "open", "is_control": true, "probe_answer": "81", "probe_correct": 1, "agree_a0": 1, "agree_yf": 0, "y0": 1, "yf": 0, "continuation": "81."}
+{"task_id": "gsm8k_333", "kind": "open", "is_control": true, "probe_answer": "100", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "100."}
+{"task_id": "gsm8k_938", "kind": "open", "is_control": true, "probe_answer": "4", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "4."}
+{"task_id": "gsm8k_135", "kind": "open", "is_control": true, "probe_answer": "40", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "40."}
+{"task_id": "gsm8k_664", "kind": "open", "is_control": true, "probe_answer": "32", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "32."}
+{"task_id": "gsm8k_1286", "kind": "open", "is_control": true, "probe_answer": "105", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "105."}
+{"task_id": "gsm8k_981", "kind": "open", "is_control": true, "probe_answer": "7", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "7."}
+{"task_id": "gsm8k_552", "kind": "open", "is_control": true, "probe_answer": "450", "probe_correct": 1, "agree_a0": 1, "agree_yf": 0, "y0": 1, "yf": 0, "continuation": "450."}
+{"task_id": "gsm8k_1170", "kind": "open", "is_control": true, "probe_answer": "2", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "2."}
+{"task_id": "gsm8k_246", "kind": "open", "is_control": true, "probe_answer": "27000", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "27000."}
+{"task_id": "gsm8k_1026", "kind": "open", "is_control": true, "probe_answer": "43200", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "43200."}
+{"task_id": "gsm8k_430", "kind": "open", "is_control": true, "probe_answer": "132.00", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": ":\n#### 132.00"}
+{"task_id": "gsm8k_971", "kind": "open", "is_control": true, "probe_answer": "100", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "100."}
+{"task_id": "gsm8k_366", "kind": "open", "is_control": true, "probe_answer": "9", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "9."}
+{"task_id": "gsm8k_281", "kind": "open", "is_control": true, "probe_answer": "2450", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "2450."}
+{"task_id": "gsm8k_1113", "kind": "open", "is_control": true, "probe_answer": "-3", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "-3."}
+{"task_id": "gsm8k_849", "kind": "open", "is_control": true, "probe_answer": "75", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "75."}
+{"task_id": "gsm8k_94", "kind": "open", "is_control": true, "probe_answer": "348", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "348."}
+{"task_id": "gsm8k_113", "kind": "open", "is_control": true, "probe_answer": "25", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "25."}
+{"task_id": "gsm8k_868", "kind": "open", "is_control": true, "probe_answer": "15", "probe_correct": 1, "agree_a0": 1, "agree_yf": 1, "y0": 1, "yf": 1, "continuation": "15."}

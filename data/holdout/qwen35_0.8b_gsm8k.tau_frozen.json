@@ -1,0 +1,15 @@
+{
+  "name": "qwen35_0.8b_gsm8k",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 150,
+  "tau_star": 0.8627770467585445,
+  "delta_dev": 0.006666666666666667,
+  "acc_never_dev": 0.47333333333333333,
+  "acc_always_dev": 0.48,
+  "acc_select_dev": 0.48,
+  "cv_r": 0.12757058388895975,
+  "cv_d": NaN,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-18T16:55:19Z"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "4b_arc",
+  "retrospective": true,
+  "n_holdout": 200,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.9543281907781386,
+  "delta_dev": 0.14,
+  "acc_never_holdout": 0.285,
+  "acc_always_holdout": 0.305,
+  "acc_select_holdout": 0.3,
+  "gain_holdout": -0.0050000000000000044,
+  "Delta_holdout": 0.015000000000000013,
+  "lambda_holdout": 0.8921078921078918,
+  "identity_err": 1.3877787807814457e-17,
+  "oracle_regret": {
+    "acc_oracle": 0.425,
+    "acc_select": 0.3,
+    "regret": 0.125,
+    "regret_frac": 1.0416666666666667,
+    "pass_h2_target": false
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.985,
+    "mean_acc": 0.3046625,
+    "std_acc": 0.004434928832574434,
+    "p95_acc": 0.31
+  },
+  "decrypted_at": "2026-07-13T16:19:40Z"
+}

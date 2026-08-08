@@ -1,0 +1,29 @@
+{
+  "name": "4b_gsm8k",
+  "retrospective": true,
+  "n_holdout": 200,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.8687514689317122,
+  "delta_dev": 0.015,
+  "acc_never_holdout": 0.805,
+  "acc_always_holdout": 0.77,
+  "acc_select_holdout": 0.815,
+  "gain_holdout": 0.009999999999999898,
+  "Delta_holdout": 0.01,
+  "lambda_holdout": 1.857692307692308e-05,
+  "identity_err": 3.469446951953614e-18,
+  "oracle_regret": {
+    "acc_oracle": 0.845,
+    "acc_select": 0.815,
+    "regret": 0.030000000000000027,
+    "regret_frac": 0.7500000000000021,
+    "pass_h2_target": false
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.05,
+    "mean_acc": 0.8032145,
+    "std_acc": 0.005242565187959036,
+    "p95_acc": 0.81
+  },
+  "decrypted_at": "2026-07-13T16:19:39Z"
+}

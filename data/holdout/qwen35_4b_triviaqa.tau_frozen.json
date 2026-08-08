@@ -1,0 +1,15 @@
+{
+  "name": "qwen35_4b_triviaqa",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 200,
+  "tau_star": 0.9172210071966592,
+  "delta_dev": 0.024999999999999998,
+  "acc_never_dev": 0.37,
+  "acc_always_dev": 0.395,
+  "acc_select_dev": 0.395,
+  "cv_r": 0.2550537569611583,
+  "cv_d": 0.549344864852271,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-16T23:58:58Z"
+}

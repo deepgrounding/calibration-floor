@@ -1,0 +1,11 @@
+{
+  "name": "qwen35_4b_truthfulqa_mc1",
+  "source_traj": "data/stage2_qwen35_4b_truthfulqa_mc1.jsonl",
+  "seed": 2026,
+  "n_total": 200,
+  "n_dev": 100,
+  "n_holdout": 100,
+  "sealed_at": "2026-07-17T02:59:44Z",
+  "retrospective": false,
+  "retrospective_note": null
+}

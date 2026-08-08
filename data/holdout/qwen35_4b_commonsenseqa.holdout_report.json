@@ -1,0 +1,29 @@
+{
+  "name": "qwen35_4b_commonsenseqa",
+  "retrospective": false,
+  "n_holdout": 100,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.801190834846046,
+  "delta_dev": 0.06,
+  "acc_never_holdout": 0.69,
+  "acc_always_holdout": 0.77,
+  "acc_select_holdout": 0.76,
+  "gain_holdout": -0.010000000000000009,
+  "Delta_holdout": 0.07,
+  "lambda_holdout": 9.221198156682025e-06,
+  "identity_err": 0.0,
+  "oracle_regret": {
+    "acc_oracle": 0.77,
+    "acc_select": 0.76,
+    "regret": 0.010000000000000009,
+    "regret_frac": NaN,
+    "pass_h2_target": false
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.87,
+    "mean_acc": 0.759724,
+    "std_acc": 0.009181711387317734,
+    "p95_acc": 0.77
+  },
+  "decrypted_at": "2026-07-17T01:27:15Z"
+}

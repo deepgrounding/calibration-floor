@@ -1,0 +1,29 @@
+{
+  "name": "qwen35_2b_mmlu",
+  "retrospective": false,
+  "n_holdout": 150,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.9051217192335781,
+  "delta_dev": 0.04666666666666667,
+  "acc_never_holdout": 0.56,
+  "acc_always_holdout": 0.6733333333333333,
+  "acc_select_holdout": 0.6733333333333333,
+  "gain_holdout": 0.0,
+  "Delta_holdout": 0.11333333333333334,
+  "lambda_holdout": 0.1898503103322381,
+  "identity_err": 2.7755575615628914e-17,
+  "oracle_regret": {
+    "acc_oracle": 0.7,
+    "acc_select": 0.6733333333333333,
+    "regret": 0.026666666666666616,
+    "regret_frac": 1.0,
+    "pass_h2_target": false
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.9866666666666667,
+    "mean_acc": 0.671818,
+    "std_acc": 0.0036650584958193913,
+    "p95_acc": 0.6733333333333333
+  },
+  "decrypted_at": "2026-07-18T19:43:38Z"
+}

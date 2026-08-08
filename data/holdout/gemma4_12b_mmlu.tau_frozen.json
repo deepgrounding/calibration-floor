@@ -1,0 +1,15 @@
+{
+  "name": "gemma4_12b_mmlu",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 100,
+  "tau_star": 0.8750268742293754,
+  "delta_dev": 0.06,
+  "acc_never_dev": 0.74,
+  "acc_always_dev": 0.81,
+  "acc_select_dev": 0.8,
+  "cv_r": 0.29485177206287977,
+  "cv_d": NaN,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-19T18:01:19Z"
+}

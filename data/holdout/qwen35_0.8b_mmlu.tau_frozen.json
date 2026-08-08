@@ -1,0 +1,15 @@
+{
+  "name": "qwen35_0.8b_mmlu",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 150,
+  "tau_star": 0.8576778445737104,
+  "delta_dev": 0.03333333333333334,
+  "acc_never_dev": 0.34,
+  "acc_always_dev": 0.37333333333333335,
+  "acc_select_dev": 0.37333333333333335,
+  "cv_r": 0.27322708263533496,
+  "cv_d": 0.24114965822153042,
+  "use_constant_rd_floor": true,
+  "frozen_at": "2026-07-18T17:21:35Z"
+}

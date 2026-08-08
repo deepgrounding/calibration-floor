@@ -1,0 +1,11 @@
+{
+  "name": "0.8b_gsm8k",
+  "source_traj": "../data/stage2_qwen35_0.8b_gsm8k.jsonl",
+  "seed": 2026,
+  "n_total": 300,
+  "n_dev": 150,
+  "n_holdout": 150,
+  "sealed_at": "2026-07-13T16:19:35Z",
+  "retrospective": true,
+  "retrospective_note": "Full-sample stats for this trajectory were already computed and reported before this seal existed (W1 gate screen). NOT eligible as primary H1/H2 evidence; retrospective/methodological only."
+}

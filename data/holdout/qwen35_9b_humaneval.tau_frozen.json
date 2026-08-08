@@ -1,0 +1,15 @@
+{
+  "name": "qwen35_9b_humaneval",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 82,
+  "tau_star": 0.963357504990707,
+  "delta_dev": 0.024390243902439025,
+  "acc_never_dev": 0.8048780487804879,
+  "acc_always_dev": 0.8292682926829268,
+  "acc_select_dev": 0.8292682926829268,
+  "cv_r": 0.21941327787382314,
+  "cv_d": NaN,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-16T12:08:26Z"
+}

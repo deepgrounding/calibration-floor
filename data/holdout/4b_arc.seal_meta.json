@@ -1,0 +1,11 @@
+{
+  "name": "4b_arc",
+  "source_traj": "../data/stage2_qwen35_4b_arc.jsonl",
+  "seed": 2026,
+  "n_total": 400,
+  "n_dev": 200,
+  "n_holdout": 200,
+  "sealed_at": "2026-07-13T16:19:39Z",
+  "retrospective": true,
+  "retrospective_note": "Full-sample stats for this trajectory were already computed and reported before this seal existed (W1 gate screen). NOT eligible as primary H1/H2 evidence; retrospective/methodological only."
+}

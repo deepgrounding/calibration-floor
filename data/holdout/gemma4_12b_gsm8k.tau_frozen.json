@@ -1,0 +1,15 @@
+{
+  "name": "gemma4_12b_gsm8k",
+  "signal": "p_norm",
+  "delta_target": 0.01,
+  "n_dev": 100,
+  "tau_star": 0.8194486364303537,
+  "delta_dev": 0.01,
+  "acc_never_dev": 0.93,
+  "acc_always_dev": 0.94,
+  "acc_select_dev": 0.94,
+  "cv_r": 0.21634396646379575,
+  "cv_d": NaN,
+  "use_constant_rd_floor": false,
+  "frozen_at": "2026-07-19T14:34:12Z"
+}

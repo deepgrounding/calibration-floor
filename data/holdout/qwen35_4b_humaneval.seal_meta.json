@@ -1,0 +1,11 @@
+{
+  "name": "qwen35_4b_humaneval",
+  "source_traj": "data/stage2_qwen35_4b_humaneval.jsonl",
+  "seed": 2026,
+  "n_total": 164,
+  "n_dev": 82,
+  "n_holdout": 82,
+  "sealed_at": "2026-07-14T19:27:53Z",
+  "retrospective": false,
+  "retrospective_note": null
+}

@@ -1,0 +1,29 @@
+{
+  "name": "qwen35_2b_gsm8k",
+  "retrospective": false,
+  "n_holdout": 150,
+  "signal": "p_norm",
+  "tau_star_from_dev": 0.8488263864140175,
+  "delta_dev": 0.013333333333333334,
+  "acc_never_holdout": 0.6933333333333334,
+  "acc_always_holdout": 0.68,
+  "acc_select_holdout": 0.7066666666666667,
+  "gain_holdout": 0.013333333333333308,
+  "Delta_holdout": 0.013333333333333334,
+  "lambda_holdout": 2.147826086956522e-05,
+  "identity_err": 3.469446951953614e-18,
+  "oracle_regret": {
+    "acc_oracle": 0.7066666666666667,
+    "acc_select": 0.7066666666666667,
+    "regret": 0.0,
+    "regret_frac": 0.0,
+    "pass_h2_target": true
+  },
+  "random_gate_baseline": {
+    "trigger_rate": 0.19333333333333333,
+    "mean_acc": 0.6907166666666666,
+    "std_acc": 0.006435470284118919,
+    "p95_acc": 0.7
+  },
+  "decrypted_at": "2026-07-18T18:31:52Z"
+}

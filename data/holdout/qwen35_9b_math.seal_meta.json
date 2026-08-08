@@ -1,0 +1,11 @@
+{
+  "name": "qwen35_9b_math",
+  "source_traj": "data/stage2_qwen35_9b_math.jsonl",
+  "seed": 2026,
+  "n_total": 400,
+  "n_dev": 200,
+  "n_holdout": 200,
+  "sealed_at": "2026-07-17T13:01:28Z",
+  "retrospective": false,
+  "retrospective_note": null
+}
