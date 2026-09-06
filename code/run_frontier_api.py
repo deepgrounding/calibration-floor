@@ -80,7 +80,7 @@ def api_chat(
         headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {key}",
-            "HTTP-Referer": "https://github.com/bamboodrift/recursive_self_improvement",
+            "HTTP-Referer": "https://github.com/deepgrounding/calibration-floor",
             "X-Title": "calibration-floor-manuscript",
         },
     )
